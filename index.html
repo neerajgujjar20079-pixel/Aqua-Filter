@@ -58,7 +58,8 @@ label{display:block;font-weight:600;margin-top:12px}input,textarea{width:100%;fo
 <label>Pincode<input name="Pincode" inputmode="numeric" autocomplete="postal-code" pattern="[1-9][0-9]{5}" title="6-digit pincode" maxlength="6" required></label>
 <label>City<input name="City" autocomplete="address-level2" required></label>
 <label>State<input name="State" autocomplete="address-level1" required></label>
-<p>Payment: <b>Cash on Delivery</b></p><button>Send order on WhatsApp</button><p>WhatsApp will open with your order. Press send there to place it.</p><p id="msg" role="status"></p></form></section>
+<p>Payment: <b>Cash on Delivery</b></p><button onclick="fbq('track', 'Purchase', {value: 499, currency: 'INR'});"
+                                         >Send order on WhatsApp</button><p>WhatsApp will open with your order. Press send there to place it.</p><p id="msg" role="status"></p></form></section>
 <section id="track"><h2>Track your order</h2><form class="box" id="tf"><label>Order ID<input id="tid" placeholder="AF123456" required></label><p><button>Track order</button></p><p id="status" role="status"></p></form></section>
 <section><h2>Delivery and returns</h2><p id="delivery"></p><p id="returns"></p><p id="contact"></p></section>
 <footer>© Aqua Filter</footer>
